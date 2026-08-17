@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Omer Kocar</title>
+<meta name="description" content="C# engineer in Gatineau, QC. Backend services with ASP.NET Core and EF Core; four years of production C# on shipped commercial games.">
+
+<meta property="og:title" content="Omer Kocar">
+<meta property="og:description" content="C# engineer. Backend services with ASP.NET Core and EF Core; four years of production C# on shipped commercial games.">
+<meta property="og:type" content="profile">
+<meta property="og:url" content="https://omrkocar.github.io/">
+
+<style>
+  :root {
+    --bg:      #fbfbfa;
+    --surface: #ffffff;
+    --border:  #e3e2df;
+    --text:    #1a1a18;
+    --muted:   #6b6a66;
+    --accent:  #1f5c4a;
+    --accent-soft: #eaf2ef;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg:      #121311;
+      --surface: #191a18;
+      --border:  #2c2e2b;
+      --text:    #e8e8e4;
+      --muted:   #9a9a94;
+      --accent:  #7fc8ae;
+      --accent-soft: #1b2a25;
+    }
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    padding: 4rem 1.5rem 6rem;
+    background: var(--bg);
+    color: var(--text);
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+          "Helvetica Neue", Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  main { max-width: 44rem; margin: 0 auto; }
+
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+
+  h1 {
+    font-size: 1.9rem;
+    line-height: 1.2;
+    margin: 0 0 .35rem;
+    letter-spacing: -.02em;
+  }
+
+  .role { color: var(--muted); margin: 0 0 1.5rem; }
+
+  .intro { font-size: 1.06rem; margin: 0 0 1.75rem; }
+
+  .links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem;
+    margin-bottom: 3.5rem;
+    padding: 0;
+    list-style: none;
+  }
+  .links a {
+    display: inline-block;
+    padding: .38rem .85rem;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    background: var(--surface);
+    font-size: .92rem;
+  }
+  .links a:hover {
+    border-color: var(--accent);
+    text-decoration: none;
+  }
+
+  h2 {
+    font-size: .8rem;
+    text-transform: uppercase;
+    letter-spacing: .09em;
+    color: var(--muted);
+    font-weight: 600;
+    margin: 0 0 1.25rem;
+    padding-bottom: .6rem;
+    border-bottom: 1px solid var(--border);
+  }
+
+  section { margin-bottom: 3.5rem; }
+
+  .item { margin-bottom: 1.9rem; }
+  .item:last-child { margin-bottom: 0; }
+
+  .item h3 {
+    font-size: 1.02rem;
+    margin: 0 0 .3rem;
+    font-weight: 600;
+  }
+
+  .item p { margin: 0 0 .5rem; color: var(--text); }
+
+  .meta {
+    font-size: .88rem;
+    color: var(--muted);
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem 1rem;
+  }
+  .meta a { font-size: .88rem; }
+
+  .stack {
+    font-size: .84rem;
+    color: var(--muted);
+    margin-top: .35rem;
+  }
+
+  .status {
+    display: none;
+    align-items: center;
+    gap: .35rem;
+    font-size: .82rem;
+    color: var(--muted);
+  }
+  .status.on { display: inline-flex; }
+  .dot {
+    width: .5rem; height: .5rem;
+    border-radius: 50%;
+    background: var(--accent);
+  }
+
+  .job { margin-bottom: 1.1rem; }
+  .job:last-child { margin-bottom: 0; }
+  .job strong { font-weight: 600; }
+  .job span { color: var(--muted); }
+
+  footer {
+    border-top: 1px solid var(--border);
+    padding-top: 1.5rem;
+    color: var(--muted);
+    font-size: .92rem;
+  }
+</style>
+</head>
+<body>
+<main>
+
+  <h1>Omer Kocar</h1>
+  <p class="role">C# engineer &middot; Gatineau, QC</p>
+
+  <p class="intro">
+    Four years of production C# on shipped commercial games: gameplay systems,
+    developer tooling, and performance work. Lately I've been building backend
+    web services with ASP.NET Core and EF Core.
+  </p>
+
+  <ul class="links">
+    <li><a href="https://github.com/omrkocar">GitHub</a></li>
+    <li><a href="https://www.linkedin.com/in/omrkocar/">LinkedIn</a></li>
+    <li><a href="https://omrkocar.itch.io">itch.io</a></li>
+    <li><a href="mailto:kocartahir@gmail.com">Email</a></li>
+  </ul>
+
+  <section>
+    <h2>Backend and tools</h2>
+
+    <div class="item">
+      <h3><a href="https://github.com/omrkocar/WarehouseAPI">WarehouseAPI</a></h3>
+      <p>
+        Inventory and order management REST API. Optimistic concurrency stops
+        inventory oversell under concurrent orders, and the integration suite
+        boots the app in-process rather than mocking around it. Runs from one
+        codebase on two clouds, with the database provider selected by
+        configuration.
+      </p>
+      <div class="meta">
+        <a href="https://warehouseapi-h38c.onrender.com/scalar/v1">Render demo</a>
+        <a href="https://warehouseapi-omer.azurewebsites.net/scalar/v1">Azure demo</a>
+        <span class="status" id="api-status"><span class="dot"></span><span id="api-status-text"></span></span>
+      </div>
+      <p class="stack">ASP.NET Core (.NET 10) &middot; EF Core &middot; PostgreSQL &middot; Azure SQL &middot; Docker &middot; xUnit</p>
+    </div>
+
+    <div class="item">
+      <h3><a href="https://github.com/omrkocar/WarehouseAPI-Frontend">WarehouseAPI Client</a></h3>
+      <p>
+        Single-page client for the API, with a token auth flow, protected
+        routing, and a typed request layer that keeps auth and error handling in
+        one place.
+      </p>
+      <div class="meta">
+        <a href="https://warehouse-api-frontend.vercel.app">Live app</a>
+      </div>
+      <p class="stack">React 19 &middot; TypeScript &middot; Vite &middot; TanStack Query</p>
+    </div>
+
+    <div class="item">
+      <h3><a href="https://github.com/omrkocar/imla">imla</a></h3>
+      <p>
+        Push-to-talk dictation for Windows. Whisper large-v3 runs on the local
+        GPU, so there is no API key, no account, and no audio leaving the
+        machine. The hotkey, clipboard and synthetic keystrokes go through Win32
+        directly.
+      </p>
+      <p class="stack">Python &middot; faster-whisper &middot; CUDA &middot; ctypes</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Games</h2>
+
+    <div class="job">
+      <strong>Chasing Rats Games</strong> &middot; Software Developer
+      <span>&middot; 2022 to now</span><br>
+      <span>Core runtime systems and internal tooling for
+      <a href="https://store.steampowered.com/app/1548180/Worship/">Worship</a>.</span>
+    </div>
+
+    <div class="job">
+      <strong>Larian Studios</strong> &middot; Software Developer Intern
+      <span>&middot; 2021</span><br>
+      <span>C++ on
+      <a href="https://store.steampowered.com/app/1086940/Baldurs_Gate_3/">Baldur's Gate 3</a>,
+      including a real-time layered surface system driven by world state.</span>
+    </div>
+
+    <div class="job">
+      <strong>Emberfall Games</strong> &middot; Founder, sole programmer
+      <span>&middot; 2025 to 2026</span><br>
+      <span>Built
+      <a href="https://store.steampowered.com/app/3850370/Veil_of_Sight/">Veil of Sight</a>
+      to a public demo: systems design, Steamworks, persistence and cloud save.</span>
+    </div>
+
+    <div class="item" style="margin-top:1.9rem">
+      <h3><a href="https://github.com/omrkocar/SazEngine">SazEngine</a></h3>
+      <p>
+        C++ game engine written from scratch to work through engine
+        architecture, rendering, memory management, and a lightweight entity
+        component system.
+      </p>
+    </div>
+
+    <div class="item">
+      <h3><a href="https://github.com/omrkocar/TheStrokeOfMidnight">The Stroke of Midnight</a></h3>
+      <p>
+        Unreal Engine first-person horror game with AI encounters, interaction
+        and progression systems, and a custom save/load framework.
+      </p>
+    </div>
+  </section>
+
+  <footer>
+    <p>
+      Reach me at <a href="mailto:kocartahir@gmail.com">kocartahir@gmail.com</a>.
+      Résumé on request.
+    </p>
+  </footer>
+
+</main>
+
+<script>
+  (function () {
+    var endpoints = [
+      { name: 'Azure',  url: 'https://warehouseapi-omer.azurewebsites.net/api/products' },
+      { name: 'Render', url: 'https://warehouseapi-h38c.onrender.com/api/products' }
+    ];
+
+    function probe(ep) {
+      var ctrl = new AbortController();
+      var timer = setTimeout(function () { ctrl.abort(); }, 10000);
+      var started = performance.now();
+      return fetch(ep.url, { signal: ctrl.signal })
+        .then(function (r) {
+          clearTimeout(timer);
+          if (!r.ok) throw new Error(r.status);
+          return { name: ep.name, ms: Math.round(performance.now() - started) };
+        });
+    }
+
+    Promise.any(endpoints.map(probe))
+      .then(function (win) {
+        document.getElementById('api-status-text').textContent =
+          win.name + ' live, ' + win.ms + ' ms';
+        document.getElementById('api-status').classList.add('on');
+      })
+      .catch(function () {});
+  })();
+</script>
+</body>
+</html>
